@@ -1,0 +1,13 @@
+{
+  "url": "https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022",
+  "final_url": "https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022",
+  "title": "Issuance of a New Work Permit - Dependents Sponsored by Family Members",
+  "domain": "mohre.gov.ae",
+  "host": "mohre.gov.ae",
+  "fetched_at": "2026-11-25T15:11:37+00:00",
+  "method": "httpx-live-download",
+  "http_status": 200,
+  "bytes": 125660,
+  "sha256": "18799c0b1f2365bf559e4d7510880472dd83318cef714593f22688c52b84a39e",
+  "extracted_chars": 3669
+}

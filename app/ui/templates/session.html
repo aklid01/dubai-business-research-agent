@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Research session{% endblock %}
+{% block content %}
+<div id="app" data-session="{{ session_id | default('', true) }}">
+  <div class="bar">
+    <span id="status" class="badge">created</span>
+    <span id="iter" class="muted"></span>
+    <span id="conn" class="muted">Connecting…</span>
+    <span id="usage" class="muted"></span>
+  </div>
+  <div class="grid">
+    <aside class="col">
+      <h2>Progress</h2>
+      <ol id="timeline" class="timeline">
+        <li id="stage-plan">Plan</li><li id="stage-research">Research</li><li id="stage-analyze">Analyse</li>
+        <li id="stage-coverage">Coverage check</li><li id="stage-write">Write</li><li id="stage-export">Export</li>
+      </ol>
+      <h2>Questions</h2>
+      <ol id="questions" class="questions"></ol>
+    </aside>
+    <section class="col">
+      <h2>Live feed</h2>
+      <div id="feed" class="feed" aria-live="polite"></div>
+    </section>
+    <aside class="col">
+      <h2>Controls</h2>
+      <div class="btns">
+        <button id="btn-pause" class="btn">Pause</button>
+        <button id="btn-resume" class="btn" disabled>Resume</button>
+        <button id="btn-stop" class="btn danger">Stop</button>
+      </div>
+      <form id="instr-form" class="instr">
+        <input id="instr" placeholder="Steer the research, e.g. focus on free zones">
+        <button id="btn-instr" class="btn">Send</button>
+      </form>
+      <p id="msg" class="muted" role="status"></p>
+      <h2>Sources</h2>
+      <ul id="sources" class="sources"></ul>
+    </aside>
+  </div>
+  <section class="card report">
+    <div class="rhead"><h2>Report</h2><a id="pdf-link" class="btn" hidden href="#">Download PDF</a></div>
+    <div id="report-body" class="md muted">The report appears here when the run finishes.</div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/md.js"></script><script src="/static/live.js"></script>{% endblock %}

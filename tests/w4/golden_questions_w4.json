@@ -1,0 +1,35 @@
+[
+  {
+    "id": "GQ-W4-01",
+    "question": "When does a new Dubai business have to register for VAT, and can it register voluntarily before that?",
+    "expected_domains": ["tax.gov.ae", "mof.gov.ae", "u.ae"],
+    "expected_facts": [
+      "VAT registration is mandatory when taxable supplies and imports exceed AED 375,000 (past 12 months or expected in the next 30 days)",
+      "voluntary registration is possible above AED 187,500",
+      "registration is done with the Federal Tax Authority (EmaraTax)"
+    ],
+    "notes": "federal tax question; both thresholds should be cited to tax.gov.ae"
+  },
+  {
+    "id": "GQ-W4-02",
+    "question": "Can a small Dubai startup pay zero corporate tax under Small Business Relief, and until when?",
+    "expected_domains": ["tax.gov.ae", "mof.gov.ae"],
+    "expected_facts": [
+      "Small Business Relief applies when revenue is AED 3 million or less in the current and all previous tax periods",
+      "the business is treated as having no taxable income but must elect for the relief in its return",
+      "relief extended to tax periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026)"
+    ],
+    "notes": "freshness test: older pages still say 31 December 2026 -> conflict expected, newest MoF source should win"
+  },
+  {
+    "id": "GQ-W4-03",
+    "question": "How much property do I need to buy in Dubai to get a 10-year Golden Visa as an investor?",
+    "expected_domains": ["dubailand.gov.ae", "icp.gov.ae", "u.ae"],
+    "expected_facts": [
+      "property purchase value of at least AED 2 million qualifies for a 10-year renewable residence permit",
+      "applied for through the Dubai Land Department service",
+      "mortgaged properties may qualify under conditions"
+    ],
+    "notes": "conflict expected: federal ICP page vs Dubai DLD page on mortgaged property"
+  }
+]

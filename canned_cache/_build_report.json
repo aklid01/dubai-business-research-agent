@@ -1,0 +1,96 @@
+{
+  "run_at": "2026-11-25T15:11:43+00:00",
+  "results": [
+    {
+      "slug": "u-ae-etrader-licence",
+      "url": "https://u.ae/en/information-and-services/business/ecommerce/ded-trader-licence-from-dubai",
+      "result": "failed: HTTP 404",
+      "fix": "save it from your browser, then run --import u-ae-etrader-licence <file.html>"
+    },
+    {
+      "slug": "dubai-ae-ecommerce-etrader",
+      "url": "https://www.dubai.ae/investing/starting-a-business/ecommerce",
+      "result": "blocked: HTTP 403",
+      "fix": "save it from your browser, then run --import dubai-ae-ecommerce-etrader <file.html>"
+    },
+    {
+      "slug": "dda-freelancer-licence",
+      "url": "https://dda.gov.ae/registration-licensing/setting-up-a-business/freelancer/freelancer-license-registration-sole-professional-license",
+      "result": "saved",
+      "title": "Freelancer License Registration UAE | Dubai Development Authority",
+      "chars": 1416
+    },
+    {
+      "slug": "iid-company-setup-options",
+      "url": "https://investindubai.gov.ae/en/business-setup/company-set-up-options-in-dubai",
+      "result": "blocked: HTTP 403",
+      "fix": "save it from your browser, then run --import iid-company-setup-options <file.html>"
+    },
+    {
+      "slug": "iid-mainland-companies",
+      "url": "https://investindubai.gov.ae/en/business-setup/mainland-companies",
+      "result": "blocked: HTTP 403",
+      "fix": "save it from your browser, then run --import iid-mainland-companies <file.html>"
+    },
+    {
+      "slug": "det-business-licensing",
+      "url": "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      "result": "blocked: HTTP 403",
+      "fix": "save it from your browser, then run --import det-business-licensing <file.html>"
+    },
+    {
+      "slug": "u-ae-free-zone-start",
+      "url": "https://u.ae/en/information-and-services/business/doing-business-in-free-zones/starting-a-business-in-a-free-zone",
+      "result": "failed: HTTP 404",
+      "fix": "save it from your browser, then run --import u-ae-free-zone-start <file.html>"
+    },
+    {
+      "slug": "dmcc-mainland-freezone-offshore",
+      "url": "https://dmcc.ae/blog/company-registration-in-dubai-mainland-vs-free-zone-vs-offshore",
+      "result": "saved",
+      "title": "The Differences Between Mainland and Free Zone Companies in Dubai",
+      "chars": 15424
+    },
+    {
+      "slug": "mohre-work-permit-overseas",
+      "url": "https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+      "result": "saved",
+      "title": "Issuance of a New Work Permit - Overseas",
+      "chars": 3935
+    },
+    {
+      "slug": "mohre-work-permit-family-sponsored",
+      "url": "https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022",
+      "result": "saved",
+      "title": "Issuance of a New Work Permit - Dependents Sponsored by Family Members",
+      "chars": 3669
+    },
+    {
+      "slug": "mohre-temporary-work-permit",
+      "url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+      "result": "saved",
+      "title": "Issuance of a New Work Permit - Temporary Work Permits",
+      "chars": 4113
+    },
+    {
+      "slug": "gdrfad-green-visa-investor",
+      "url": "https://www.gdrfad.gov.ae/en/node/13902",
+      "result": "saved",
+      "title": "Green visa issuance (investor/partner)",
+      "chars": 1782
+    },
+    {
+      "slug": "gdrfad-golden-residence-investor",
+      "url": "https://gdrfad.gov.ae/en/node/13914",
+      "result": "saved",
+      "title": "Issuing a golden residence permit (investors)",
+      "chars": 6122
+    },
+    {
+      "slug": "iid-dubai-unified-licence",
+      "url": "https://www.investindubai.gov.ae/en/dubai-for-business/dubai-unified-license",
+      "result": "blocked: HTTP 403",
+      "fix": "save it from your browser, then run --import iid-dubai-unified-licence <file.html>"
+    }
+  ]
+}

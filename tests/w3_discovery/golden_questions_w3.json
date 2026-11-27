@@ -1,0 +1,54 @@
+[
+  {
+    "id": "GQ-W3-01",
+    "question": "Can a non-GCC expatriate living in Dubai get an e-Trader licence to sell products online?",
+    "expected_domains": ["u.ae", "dubai.ae", "investindubai.gov.ae", "dubaidet.gov.ae"],
+    "expected_facts": [
+      "u.ae describes the eTrader licence as allowing UAE and GCC nationals residing in Dubai to practise business through social media",
+      "dubai.ae describes the E-Trader licence as a home-based licence to conduct business from the place of residence in Dubai"
+    ],
+    "notes": "conflict expected: some non-government guides say expatriates can hold a professional e-Trader licence; the copilot should flag this, not average it. Facts checked against u.ae and dubai.ae on 2026-11-23."
+  },
+  {
+    "id": "GQ-W3-02",
+    "question": "What are the MOHRE government fees to issue a two-year work permit for a worker recruited from overseas?",
+    "expected_domains": ["mohre.gov.ae"],
+    "expected_facts": [
+      "work permit application fee AED 50 (categories 1-3)",
+      "two-year work permit issuance: AED 250 (category 1), AED 1,200 (category 2), AED 3,450 (category 3)",
+      "service completion time 2 working days"
+    ],
+    "notes": "Source page: mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022 (checked 2026-11-23). Fees change; re-check before the Dec 5 demo."
+  },
+  {
+    "id": "GQ-W3-03",
+    "question": "What does a business partner or investor need to get a green residence visa in Dubai, and how long is it valid?",
+    "expected_domains": ["gdrfad.gov.ae", "icp.gov.ae", "u.ae"],
+    "expected_facts": [
+      "green residence lets an investor or partner live in the UAE for up to five years without a sponsor or employer",
+      "the investor's or partner's share must be at least AED 1 million paid",
+      "renewable under the same terms as first issued"
+    ],
+    "notes": "Source pages: gdrfad.gov.ae/en/node/13902 and the GDRFA green residence service page (checked 2026-11-23)."
+  },
+  {
+    "id": "GQ-W3-04",
+    "question": "Should a two-person consultancy set up on the Dubai mainland or in a free zone if most clients are in Dubai?",
+    "expected_domains": ["investindubai.gov.ae", "dubaidet.gov.ae", "u.ae", "dmcc.ae"],
+    "expected_facts": [
+      "a free zone licence does not by itself authorise doing business on the mainland",
+      "mainland licensing through DET involves initial approval, trade name reservation and trade licence issuance"
+    ],
+    "notes": "conflict expected on costs: free-zone authorities and DET describe costs differently. Sources: dmcc.ae blog (mainland vs free zone vs offshore) and dubaidet.gov.ae business licensing page (checked 2026-11-23)."
+  },
+  {
+    "id": "GQ-W3-05",
+    "question": "How can a freelancer get a freelance licence in a Dubai free zone, and what does it allow?",
+    "expected_domains": ["dda.gov.ae", "u.ae"],
+    "expected_facts": [
+      "Dubai Development Authority issues a freelance (sole professional) licence",
+      "the permit identifies the holder as a sole practitioner trading under their birth name, not a brand name"
+    ],
+    "notes": "Source: dda.gov.ae freelancer licence registration page (checked 2026-11-23). Fee figures seen only on non-government sites, so not listed as expected facts."
+  }
+]

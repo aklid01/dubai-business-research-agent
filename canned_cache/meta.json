@@ -1,0 +1,190 @@
+{
+  "pages": [
+    {
+      "slug": "uae-business",
+      "url": "https://u.ae/en/information-and-services/business",
+      "title": "Business | The Official Portal of the UAE Government",
+      "domain": "u.ae",
+      "file": "uae-business.html",
+      "tags": [
+        "business",
+        "licence",
+        "license"
+      ]
+    },
+    {
+      "slug": "uae-residence-visa",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas",
+      "title": "Types of visas | The Official Portal of the UAE Government",
+      "domain": "u.ae",
+      "file": "uae-residence-visa.html",
+      "tags": [
+        "visa",
+        "permit"
+      ]
+    },
+    {
+      "slug": "mohre-home",
+      "url": "https://www.mohre.gov.ae/en/home.aspx",
+      "title": "Homepage | Ministry of Human Resources & Emiratisation - MOHRE",
+      "domain": "mohre.gov.ae",
+      "file": "mohre-home.html",
+      "tags": [
+        "permit",
+        "employees"
+      ]
+    },
+    {
+      "slug": "gdrfa-services",
+      "url": "https://gdrfad.gov.ae/en/services",
+      "title": "Services",
+      "domain": "gdrfad.gov.ae",
+      "file": "gdrfa-services.html",
+      "tags": [
+        "visa",
+        "permit"
+      ]
+    },
+    {
+      "slug": "fta-corporate-tax",
+      "url": "https://tax.gov.ae/en/corporate-tax.aspx",
+      "title": "Federal Tax Authority United Arab Emirates",
+      "domain": "tax.gov.ae",
+      "file": "fta-corporate-tax.html",
+      "tags": [
+        "tax",
+        "cost"
+      ]
+    },
+    {
+      "slug": "dmcc-home",
+      "url": "https://www.dmcc.ae/",
+      "title": "World's premier business destination | DMCC",
+      "domain": "dmcc.ae",
+      "file": "dmcc-home.html",
+      "tags": [
+        "freezone",
+        "cost",
+        "licence"
+      ]
+    },
+    {
+      "slug": "dda-freelancer-licence",
+      "url": "https://dda.gov.ae/registration-licensing/setting-up-a-business/freelancer/freelancer-license-registration-sole-professional-license",
+      "title": "Freelancer License Registration UAE | Dubai Development Authority",
+      "domain": "dda.gov.ae",
+      "file": "dda-freelancer-licence.html",
+      "tags": [
+        "freelance",
+        "freelancer",
+        "permit",
+        "licence",
+        "freezone"
+      ],
+      "fetched_at": "2026-11-25T15:11:29+00:00",
+      "method": "httpx-live-download",
+      "sha256": "b5220d99206263343b072d2ef85a06761bd8a80a0befa7c9e5782d3e7044fe14"
+    },
+    {
+      "slug": "dmcc-mainland-freezone-offshore",
+      "url": "https://dmcc.ae/blog/company-registration-in-dubai-mainland-vs-free-zone-vs-offshore",
+      "title": "The Differences Between Mainland and Free Zone Companies in Dubai",
+      "domain": "dmcc.ae",
+      "file": "dmcc-mainland-freezone-offshore.html",
+      "tags": [
+        "mainland",
+        "freezone",
+        "offshore",
+        "cost",
+        "comparison"
+      ],
+      "fetched_at": "2026-11-25T15:11:32+00:00",
+      "method": "httpx-live-download",
+      "sha256": "de24c574d360cac07df4082ed57f9fcc75de1bb00197b18186b384d6a9465792"
+    },
+    {
+      "slug": "mohre-work-permit-overseas",
+      "url": "https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+      "title": "Issuance of a New Work Permit - Overseas",
+      "domain": "mohre.gov.ae",
+      "file": "mohre-work-permit-overseas.html",
+      "tags": [
+        "work",
+        "permit",
+        "fees",
+        "employees",
+        "mohre",
+        "hire"
+      ],
+      "fetched_at": "2026-11-25T15:11:34+00:00",
+      "method": "httpx-live-download",
+      "sha256": "47cbfb010f0a95c913d9aa4eba5767f9cafcf080edd1bc626fba4d67eacdaddc"
+    },
+    {
+      "slug": "mohre-work-permit-family-sponsored",
+      "url": "https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022",
+      "title": "Issuance of a New Work Permit - Dependents Sponsored by Family Members",
+      "domain": "mohre.gov.ae",
+      "file": "mohre-work-permit-family-sponsored.html",
+      "tags": [
+        "work",
+        "permit",
+        "fees",
+        "dependents",
+        "mohre"
+      ],
+      "fetched_at": "2026-11-25T15:11:37+00:00",
+      "method": "httpx-live-download",
+      "sha256": "18799c0b1f2365bf559e4d7510880472dd83318cef714593f22688c52b84a39e"
+    },
+    {
+      "slug": "mohre-temporary-work-permit",
+      "url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+      "title": "Issuance of a New Work Permit - Temporary Work Permits",
+      "domain": "mohre.gov.ae",
+      "file": "mohre-temporary-work-permit.html",
+      "tags": [
+        "work",
+        "permit",
+        "temporary",
+        "mohre"
+      ],
+      "fetched_at": "2026-11-25T15:11:39+00:00",
+      "method": "httpx-live-download",
+      "sha256": "9078f0a2743ad6e0eca666ea2bc801ca85107f98c39f6454bef9efce2ded75b0"
+    },
+    {
+      "slug": "gdrfad-green-visa-investor",
+      "url": "https://www.gdrfad.gov.ae/en/node/13902",
+      "title": "Green visa issuance (investor/partner)",
+      "domain": "gdrfad.gov.ae",
+      "file": "gdrfad-green-visa-investor.html",
+      "tags": [
+        "visa",
+        "residence",
+        "green",
+        "investor",
+        "partner"
+      ],
+      "fetched_at": "2026-11-25T15:11:40+00:00",
+      "method": "httpx-live-download",
+      "sha256": "ed2251e0e5542b6b18f2dfaca7baf9b49dc018d93ba5791f31dd430c2e2809e8"
+    },
+    {
+      "slug": "gdrfad-golden-residence-investor",
+      "url": "https://gdrfad.gov.ae/en/node/13914",
+      "title": "Issuing a golden residence permit (investors)",
+      "domain": "gdrfad.gov.ae",
+      "file": "gdrfad-golden-residence-investor.html",
+      "tags": [
+        "visa",
+        "residence",
+        "golden",
+        "investor"
+      ],
+      "fetched_at": "2026-11-25T15:11:41+00:00",
+      "method": "httpx-live-download",
+      "sha256": "745e8113fbe6e86dca1cbc92677970a4d8d5dbb5a4235cffda3764b750757812"
+    }
+  ]
+}

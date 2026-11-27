@@ -1,0 +1,13 @@
+{
+  "url": "https://www.gdrfad.gov.ae/en/node/13902",
+  "final_url": "https://www.gdrfad.gov.ae/en/services/2b2f69af-408c-11ed-4fe5-0050569629e8",
+  "title": "Green visa issuance (investor/partner)",
+  "domain": "gdrfad.gov.ae",
+  "host": "www.gdrfad.gov.ae",
+  "fetched_at": "2026-11-25T15:11:40+00:00",
+  "method": "httpx-live-download",
+  "http_status": 200,
+  "bytes": 247686,
+  "sha256": "ed2251e0e5542b6b18f2dfaca7baf9b49dc018d93ba5791f31dd430c2e2809e8",
+  "extracted_chars": 1782
+}

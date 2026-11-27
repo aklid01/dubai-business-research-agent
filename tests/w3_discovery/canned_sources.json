@@ -1,0 +1,94 @@
+{
+  "_about": "Real official pages to save into canned_cache/. Every URL was found in web search results on 2026-11-23 and belongs to a domain in ALLOWED_DOMAINS. build_canned_cache.py downloads them; nothing here is invented. Tags are search keywords for offline (canned) mode, same idea as the skeleton's meta.json tags.",
+  "sources": [
+    {
+      "slug": "u-ae-etrader-licence",
+      "topic": "e-trader licence",
+      "url": "https://u.ae/en/information-and-services/business/ecommerce/ded-trader-licence-from-dubai",
+      "tags": ["etrader", "e-trader", "licence", "license", "online", "freelancer", "social"]
+    },
+    {
+      "slug": "dubai-ae-ecommerce-etrader",
+      "topic": "e-trader licence",
+      "url": "https://www.dubai.ae/investing/starting-a-business/ecommerce",
+      "tags": ["etrader", "e-trader", "ecommerce", "online", "licence", "home"]
+    },
+    {
+      "slug": "dda-freelancer-licence",
+      "topic": "freelance permit",
+      "url": "https://dda.gov.ae/registration-licensing/setting-up-a-business/freelancer/freelancer-license-registration-sole-professional-license",
+      "tags": ["freelance", "freelancer", "permit", "licence", "freezone"]
+    },
+    {
+      "slug": "iid-company-setup-options",
+      "topic": "mainland vs free zone",
+      "url": "https://investindubai.gov.ae/en/business-setup/company-set-up-options-in-dubai",
+      "tags": ["mainland", "freezone", "free", "zone", "setup", "company", "cost"]
+    },
+    {
+      "slug": "iid-mainland-companies",
+      "topic": "mainland vs free zone",
+      "url": "https://investindubai.gov.ae/en/business-setup/mainland-companies",
+      "tags": ["mainland", "company", "licence", "setup", "ownership"]
+    },
+    {
+      "slug": "det-business-licensing",
+      "topic": "mainland vs free zone",
+      "url": "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      "tags": ["mainland", "licence", "license", "trade", "approval", "initial"]
+    },
+    {
+      "slug": "u-ae-free-zone-start",
+      "topic": "mainland vs free zone",
+      "url": "https://u.ae/en/information-and-services/business/doing-business-in-free-zones/starting-a-business-in-a-free-zone",
+      "tags": ["freezone", "free", "zone", "setup", "licence"]
+    },
+    {
+      "slug": "dmcc-mainland-freezone-offshore",
+      "topic": "mainland vs free zone costs",
+      "url": "https://dmcc.ae/blog/company-registration-in-dubai-mainland-vs-free-zone-vs-offshore",
+      "tags": ["mainland", "freezone", "offshore", "cost", "comparison"]
+    },
+    {
+      "slug": "mohre-work-permit-overseas",
+      "topic": "MOHRE work permits",
+      "url": "https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+      "tags": ["work", "permit", "fees", "employees", "mohre", "hire"]
+    },
+    {
+      "slug": "mohre-work-permit-family-sponsored",
+      "topic": "MOHRE work permits",
+      "url": "https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022",
+      "tags": ["work", "permit", "fees", "dependents", "mohre"]
+    },
+    {
+      "slug": "mohre-temporary-work-permit",
+      "topic": "MOHRE work permits",
+      "url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+      "tags": ["work", "permit", "temporary", "mohre"]
+    },
+    {
+      "slug": "gdrfad-green-visa-investor",
+      "topic": "GDRFA visa steps",
+      "url": "https://www.gdrfad.gov.ae/en/node/13902",
+      "tags": ["visa", "residence", "green", "investor", "partner"]
+    },
+    {
+      "slug": "gdrfad-golden-residence-investor",
+      "topic": "GDRFA visa steps",
+      "url": "https://gdrfad.gov.ae/en/node/13914",
+      "tags": ["visa", "residence", "golden", "investor"]
+    },
+    {
+      "slug": "iid-dubai-unified-licence",
+      "topic": "mainland licence",
+      "url": "https://www.investindubai.gov.ae/en/dubai-for-business/dubai-unified-license",
+      "tags": ["licence", "unified", "mainland", "freezone", "dul"]
+    }
+  ],
+  "sample_queries": [
+    "e-trader licence Dubai requirements",
+    "MOHRE new work permit fees",
+    "Dubai mainland vs free zone company setup"
+  ]
+}

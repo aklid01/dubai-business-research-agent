@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+artifacts/
+dist/
+canned_cache/
+docs/
+member-specs/
+_pdfbuild/
+AGENTS.md
+research.db
+*.pdf
+app/evaluation/faq_baseline/index.html
+app/ui/templates/
+tests/w4/injection/fixtures/

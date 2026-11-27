@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Report{% endblock %}
+{% block content %}
+<div id="rep" data-session="{{ session_id | default('', true) }}">
+  <p><a id="back" href="#">← Back to live session</a> <a id="pdf" class="btn" href="#">Download PDF</a></p>
+  <article id="body" class="card md">Loading…</article>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="/static/md.js"></script>
+<script>
+(async () => {
+  const sid = document.getElementById('rep').dataset.session || location.pathname.split('/').filter(Boolean)[1] || '';
+  document.getElementById('back').href = '/sessions/' + sid;
+  document.getElementById('pdf').href = '/api/sessions/' + sid + '/report.pdf';
+  const body = document.getElementById('body');
+  try {
+    const s = await (await fetch('/api/sessions/' + sid)).json();
+    const r = await fetch('/api/sessions/' + sid + '/report');
+    if (!r.ok) { body.textContent = 'Report not ready yet.'; return; }
+    body.innerHTML = window.renderMarkdown(await r.text(), s.sources || []);
+  } catch (e) { body.textContent = 'Could not load the report.'; }
+})();
+</script>
+{% endblock %}

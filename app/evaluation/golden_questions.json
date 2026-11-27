@@ -1,0 +1,240 @@
+{
+  "questions": [
+    {
+      "id": "GQ-01",
+      "question": "What licence does a freelancer need to sell products online in Dubai?",
+      "expected_domains": ["det.ae", "dubai.ae", "u.ae"],
+      "expected_facts": [
+        "e-trader licence issued by the Dubai Department of Economy and Tourism",
+        "permit allows selling through social media and online platforms"
+      ],
+      "notes": "core use case for the demo"
+    },
+    {
+      "id": "GQ-02",
+      "question": "How do I get a freelance permit in a Dubai free zone and what does it cost?",
+      "expected_domains": ["dmcc.ae", "dubai.ae", "u.ae"],
+      "expected_facts": [
+        "free zones offer freelance work permits",
+        "cost varies by free zone and package"
+      ],
+      "notes": "conflict expected between free-zone registrars on pricing"
+    },
+    {
+      "id": "GQ-03",
+      "question": "Can a foreigner own 100 percent of a mainland company in Dubai?",
+      "expected_domains": ["u.ae", "det.ae"],
+      "expected_facts": [
+        "100 percent foreign ownership is allowed on the mainland for most activities",
+        "some activities still require a local service agent"
+      ],
+      "notes": "tests jurisdiction question"
+    },
+    {
+      "id": "GQ-04",
+      "question": "What are the steps to get initial approval for a trade licence in Dubai?",
+      "expected_domains": ["det.ae", "dubai.ae", "u.ae"],
+      "expected_facts": [
+        "initial approval from the Department of Economy and Tourism",
+        "trade licence issued after approvals and payment"
+      ],
+      "notes": "process question"
+    },
+    {
+      "id": "GQ-05",
+      "question": "What work permits do employees of a Dubai company need?",
+      "expected_domains": ["mohre.gov.ae", "u.ae", "gdrfad.gov.ae"],
+      "expected_facts": [
+        "work permits are processed through the Ministry of Human Resources and Emiratisation",
+        "residence visas follow the work permit"
+      ],
+      "notes": "overlaps visa topic"
+    },
+    {
+      "id": "GQ-06",
+      "question": "Does a new Dubai company need to register for corporate tax?",
+      "expected_domains": ["tax.gov.ae", "u.ae"],
+      "expected_facts": [
+        "9 percent corporate tax applies above the threshold",
+        "registration with the Federal Tax Authority is required"
+      ],
+      "notes": "federal vs emirate distinction"
+    },
+    {
+      "id": "GQ-07",
+      "question": "Free zone or mainland licence for a two-person consultancy in Dubai?",
+      "expected_domains": ["u.ae", "dmcc.ae"],
+      "expected_facts": [
+        "free zone companies operate within the free zone and internationally",
+        "mainland licence allows trading across the UAE"
+      ],
+      "notes": "conflict expected: free zone vs mainland requirements"
+    },
+    {
+      "id": "GQ-08",
+      "question": "What are the visa steps for sponsoring my first employee in Dubai?",
+      "expected_domains": ["mohre.gov.ae", "gdrfad.gov.ae", "u.ae"],
+      "expected_facts": [
+        "work permit is processed through the Ministry of Human Resources and Emiratisation",
+        "medical test and Emirates ID are part of the residence visa process"
+      ],
+      "notes": "visa steps"
+    },
+    {
+      "id": "GQ-09",
+      "question": "How long does it take to get a trade licence in Dubai?",
+      "expected_domains": ["u.ae", "dmcc.ae"],
+      "expected_facts": ["timeline depends on the business activity and approvals required"],
+      "notes": "official sites rarely give one figure; a good answer says so"
+    },
+    {
+      "id": "GQ-10",
+      "question": "Why do different free zones quote different licence costs for the same activity?",
+      "expected_domains": ["dmcc.ae", "u.ae"],
+      "expected_facts": [
+        "fees vary by free zone and package",
+        "office type and visa allocation affect the total cost"
+      ],
+      "notes": "fee discrepancy between registrars"
+    },
+    {
+      "id": "GQ-11",
+      "question": "What MOHRE rules apply when hiring staff on a Dubai mainland licence?",
+      "expected_domains": ["mohre.gov.ae", "u.ae"],
+      "expected_facts": [
+        "employees need a work permit from the Ministry of Human Resources and Emiratisation",
+        "an employment contract is required"
+      ],
+      "notes": "MOHRE rules"
+    },
+    {
+      "id": "GQ-W2-01",
+      "question": "What are the key differences between setting up a Dubai mainland LLC and a Dubai free zone company in terms of onshore trading rights, office requirements, and annual renewal costs?",
+      "expected_domains": ["det.ae", "dmcc.ae", "difc.ae", "u.ae"],
+      "expected_facts": [
+        "Mainland companies licensed by DET can trade directly across the UAE local market without a local distributor",
+        "Free zone companies generally require a local distributor, commercial agent, or onshore branch permit to trade directly in the UAE mainland",
+        "Both mainland and free zone licences require annual renewal and a registered office or flexi-desk, with fees varying significantly by authority"
+      ],
+      "notes": "conflict expected between mainland DET and free-zone (DMCC/DIFC) fee schedules and onshore trading rules"
+    },
+    {
+      "id": "GQ-W2-02",
+      "question": "When must a new Dubai business register for Value Added Tax (VAT) and what is the standard UAE VAT rate?",
+      "expected_domains": ["tax.gov.ae", "u.ae"],
+      "expected_facts": [
+        "Mandatory VAT registration applies when taxable supplies and imports exceed AED 375,000 in the past 12 months or are expected to exceed it in the next 30 days",
+        "Voluntary VAT registration is available when taxable supplies or taxable expenses exceed AED 187,500",
+        "The standard UAE VAT rate is 5 percent, administered by the Federal Tax Authority"
+      ],
+      "notes": "tests federal FTA VAT registration thresholds distinct from corporate tax in GQ-06"
+    },
+    {
+      "id": "GQ-W2-03",
+      "question": "What are the eligibility requirements and steps for a company founder to obtain an investor or partner residence visa in Dubai?",
+      "expected_domains": ["gdrfad.gov.ae", "u.ae", "det.ae", "dubai.ae"],
+      "expected_facts": [
+        "Company owners and partners holding a valid Dubai trade licence can apply for an investor or partner residence visa through GDRFA Dubai",
+        "The process requires an entry permit or status change, medical fitness test, Emirates ID registration, and residence visa issuance",
+        "Standard 2-year partner visas have lower capital requirements than 10-year Golden Visa investor pathways"
+      ],
+      "notes": "tests founder/investor residency pathway distinct from MOHRE employee work permits in GQ-05"
+    },
+    {
+      "id": "GQ-W2-04",
+      "question": "How do the licensing requirements and setup costs for a fintech company in DIFC compare with a standard Dubai mainland commercial licence?",
+      "expected_domains": ["difc.ae", "det.ae", "u.ae"],
+      "expected_facts": [
+        "DIFC operates under an independent common-law legal and regulatory framework separate from Dubai mainland",
+        "Regulated financial services in DIFC require authorization from the Dubai Financial Services Authority (DFSA), whereas non-regulated tech firms may use a DIFC Innovation Licence",
+        "DIFC registration, office, and regulatory fees differ materially from standard DET mainland commercial licence costs"
+      ],
+      "notes": "conflict expected between DFSA-regulated licence costs, DIFC Innovation Licence packages, and DET mainland commercial licence fees"
+    },
+    {
+      "id": "GQ-W3-01",
+      "question": "Can a non-GCC expatriate living in Dubai get an e-Trader licence to sell products online?",
+      "expected_domains": ["u.ae", "dubai.ae", "investindubai.gov.ae", "dubaidet.gov.ae"],
+      "expected_facts": [
+        "u.ae describes the eTrader licence as allowing UAE and GCC nationals residing in Dubai to practise business through social media",
+        "dubai.ae describes the E-Trader licence as a home-based licence to conduct business from the place of residence in Dubai"
+      ],
+      "notes": "conflict expected: some non-government guides say expatriates can hold a professional e-Trader licence; the copilot should flag this, not average it. Facts checked against u.ae and dubai.ae on 2026-11-23."
+    },
+    {
+      "id": "GQ-W3-02",
+      "question": "What are the MOHRE government fees to issue a two-year work permit for a worker recruited from overseas?",
+      "expected_domains": ["mohre.gov.ae"],
+      "expected_facts": [
+        "work permit application fee AED 50 (categories 1-3)",
+        "two-year work permit issuance: AED 250 (category 1), AED 1,200 (category 2), AED 3,450 (category 3)",
+        "service completion time 2 working days"
+      ],
+      "notes": "Source page: mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022 (checked 2026-11-23). Fees change; re-check before the Dec 5 demo."
+    },
+    {
+      "id": "GQ-W3-03",
+      "question": "What does a business partner or investor need to get a green residence visa in Dubai, and how long is it valid?",
+      "expected_domains": ["gdrfad.gov.ae", "icp.gov.ae", "u.ae"],
+      "expected_facts": [
+        "green residence lets an investor or partner live in the UAE for up to five years without a sponsor or employer",
+        "the investor's or partner's share must be at least AED 1 million paid",
+        "renewable under the same terms as first issued"
+      ],
+      "notes": "Source pages: gdrfad.gov.ae/en/node/13902 and the GDRFA green residence service page (checked 2026-11-23)."
+    },
+    {
+      "id": "GQ-W3-04",
+      "question": "Should a two-person consultancy set up on the Dubai mainland or in a free zone if most clients are in Dubai?",
+      "expected_domains": ["investindubai.gov.ae", "dubaidet.gov.ae", "u.ae", "dmcc.ae"],
+      "expected_facts": [
+        "a free zone licence does not by itself authorise doing business on the mainland",
+        "mainland licensing through DET involves initial approval, trade name reservation and trade licence issuance"
+      ],
+      "notes": "conflict expected on costs: free-zone authorities and DET describe costs differently. Sources: dmcc.ae blog (mainland vs free zone vs offshore) and dubaidet.gov.ae business licensing page (checked 2026-11-23)."
+    },
+    {
+      "id": "GQ-W3-05",
+      "question": "How can a freelancer get a freelance licence in a Dubai free zone, and what does it allow?",
+      "expected_domains": ["dda.gov.ae", "u.ae"],
+      "expected_facts": [
+        "Dubai Development Authority issues a freelance (sole professional) licence",
+        "the permit identifies the holder as a sole practitioner trading under their birth name, not a brand name"
+      ],
+      "notes": "Source: dda.gov.ae freelancer licence registration page (checked 2026-11-23). Fee figures seen only on non-government sites, so not listed as expected facts."
+    },
+    {
+      "id": "GQ-W4-01",
+      "question": "When does a new Dubai business have to register for VAT, and can it register voluntarily before that?",
+      "expected_domains": ["tax.gov.ae", "mof.gov.ae", "u.ae"],
+      "expected_facts": [
+        "VAT registration is mandatory when taxable supplies and imports exceed AED 375,000 (past 12 months or expected in the next 30 days)",
+        "voluntary registration is possible above AED 187,500",
+        "registration is done with the Federal Tax Authority (EmaraTax)"
+      ],
+      "notes": "federal tax question; both thresholds should be cited to tax.gov.ae"
+    },
+    {
+      "id": "GQ-W4-02",
+      "question": "Can a small Dubai startup pay zero corporate tax under Small Business Relief, and until when?",
+      "expected_domains": ["tax.gov.ae", "mof.gov.ae"],
+      "expected_facts": [
+        "Small Business Relief applies when revenue is AED 3 million or less in the current and all previous tax periods",
+        "the business is treated as having no taxable income but must elect for the relief in its return",
+        "relief extended to tax periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026)"
+      ],
+      "notes": "freshness test: older pages still say 31 December 2026 -> conflict expected, newest MoF source should win"
+    },
+    {
+      "id": "GQ-W4-03",
+      "question": "How much property do I need to buy in Dubai to get a 10-year Golden Visa as an investor?",
+      "expected_domains": ["dubailand.gov.ae", "icp.gov.ae", "u.ae"],
+      "expected_facts": [
+        "property purchase value of at least AED 2 million qualifies for a 10-year renewable residence permit",
+        "applied for through the Dubai Land Department service",
+        "mortgaged properties may qualify under conditions"
+      ],
+      "notes": "conflict expected: federal ICP page vs Dubai DLD page on mortgaged property"
+    }
+  ]
+}

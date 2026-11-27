@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card hero">
+  <h1>Dubai Business Setup Research Copilot</h1>
+  <p class="lead">Ask a business-setup question. An agent researches official UAE sources live and writes a cited report. You can pause, steer or block sources at any time.</p>
+  <form id="wizard">
+    <label for="topic">Your question</label>
+    <textarea id="topic" required minlength="10" rows="4" placeholder="e.g. What licence do I need to sell products online as a freelancer in Dubai?"></textarea>
+    <label for="constraints">Constraints (optional, comma-separated)</label>
+    <input id="constraints" placeholder="budget under AED 30,000, solo founder">
+    <button class="btn primary" id="go">Start research</button>
+    <p id="err" class="err" hidden></p>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+document.getElementById('wizard').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const go = document.getElementById('go'), err = document.getElementById('err');
+  go.disabled = true; err.hidden = true;
+  try {
+    const topic = document.getElementById('topic').value.trim();
+    const constraints = document.getElementById('constraints').value.split(',').map(s => s.trim()).filter(Boolean);
+    let r = await fetch('/api/sessions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ topic, constraints }) });
+    if (!r.ok) throw new Error('Could not create session (' + r.status + ')');
+    const data = await r.json();
+    r = await fetch('/api/sessions/' + data.session_id + '/start', { method: 'POST' });
+    if (!r.ok) throw new Error('Could not start session (' + r.status + ')');
+    location.href = '/sessions/' + data.session_id;
+  } catch (x) { err.textContent = x.message; err.hidden = false; go.disabled = false; }
+});
+</script>
+{% endblock %}

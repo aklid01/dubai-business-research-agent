@@ -1,0 +1,13 @@
+{
+  "url": "https://gdrfad.gov.ae/en/node/13914",
+  "final_url": "https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8",
+  "title": "Issuing a golden residence permit (investors)",
+  "domain": "gdrfad.gov.ae",
+  "host": "gdrfad.gov.ae",
+  "fetched_at": "2026-11-25T15:11:41+00:00",
+  "method": "httpx-live-download",
+  "http_status": 200,
+  "bytes": 252319,
+  "sha256": "745e8113fbe6e86dca1cbc92677970a4d8d5dbb5a4235cffda3764b750757812",
+  "extracted_chars": 6122
+}

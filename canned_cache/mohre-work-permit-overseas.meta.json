@@ -1,0 +1,13 @@
+{
+  "url": "https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+  "final_url": "https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+  "title": "Issuance of a New Work Permit - Overseas",
+  "domain": "mohre.gov.ae",
+  "host": "mohre.gov.ae",
+  "fetched_at": "2026-11-25T15:11:34+00:00",
+  "method": "httpx-live-download",
+  "http_status": 200,
+  "bytes": 127192,
+  "sha256": "47cbfb010f0a95c913d9aa4eba5767f9cafcf080edd1bc626fba4d67eacdaddc",
+  "extracted_chars": 3935
+}

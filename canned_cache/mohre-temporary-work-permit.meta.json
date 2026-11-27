@@ -1,0 +1,13 @@
+{
+  "url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+  "final_url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+  "title": "Issuance of a New Work Permit - Temporary Work Permits",
+  "domain": "mohre.gov.ae",
+  "host": "www.mohre.gov.ae",
+  "fetched_at": "2026-11-25T15:11:39+00:00",
+  "method": "httpx-live-download",
+  "http_status": 200,
+  "bytes": 127027,
+  "sha256": "9078f0a2743ad6e0eca666ea2bc801ca85107f98c39f6454bef9efce2ded75b0",
+  "extracted_chars": 4113
+}

@@ -1,0 +1,113 @@
+{
+  "recorded_at": "2026-11-25T15:10:51+00:00",
+  "query": "MOHRE new work permit fees",
+  "request_body": {
+    "query": "MOHRE new work permit fees",
+    "search_depth": "basic",
+    "max_results": 10,
+    "include_domains": [
+      "u.ae",
+      "dubai.ae",
+      "dubaidet.gov.ae",
+      "investindubai.gov.ae",
+      "mohre.gov.ae",
+      "gdrfad.gov.ae",
+      "icp.gov.ae",
+      "uaelegislation.gov.ae",
+      "tax.gov.ae",
+      "dmcc.ae",
+      "difc.ae",
+      "dda.gov.ae"
+    ]
+  },
+  "response": {
+    "query": "MOHRE new work permit fees",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://mohre.gov.ae/en/services/work-permits-of-golden-visa-holders-2022",
+        "title": "Issuance of a New Work Permit - Work Permits of Golden Visa Holders",
+        "content": "Business Centers commission is capped at 72 dirhams · Federal fees of 50 dirhams · Except for federal charges, the service is free of charge via MOHRE's website",
+        "score": 0.7675156,
+        "raw_content": null,
+        "id": "22165e-00"
+      },
+      {
+        "url": "https://mohre.gov.ae/en/services/work-permit-for-uae-national-trainees-2022",
+        "title": "Issuance of a New Work Permit - Work Permit for UAE-National...",
+        "content": "Business Centers commission is capped at 72 dirhams · Federal fees of 50 dirhams · Except for federal charges, the service is free of charge via MOHRE's website",
+        "score": 0.76699245,
+        "raw_content": null,
+        "id": "959977-01"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/mission-work-permit-2022",
+        "title": "Issuance of a New Work Permit - Mission Work Permit | Services...",
+        "content": "Business Centers commission is capped at 72 dirhams · Federal fees of 50 dirhams · Except for federal charges, the service is free of charge via MOHRE's website",
+        "score": 0.7657686,
+        "raw_content": null,
+        "id": "1faa04-02"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/temporary-work-permits-2022",
+        "title": "Issuance of a New Work Permit - Temporary Work Permits | Services...",
+        "content": "Business Centers commission is capped at 72 dirhams · Federal fees of 50 dirhams · Except for federal charges, the service is free of charge via MOHRE's website",
+        "score": 0.7558173,
+        "raw_content": null,
+        "id": "b17d99-03"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/issuance-of-a-new-work-permit-domestic-workers-2022",
+        "title": "Issuance of a New Work Permit - Domestic Workers | Services...",
+        "content": "Except for federal charges, the service is free of charge via MOHRE's website and smart app. *Please note that the fees shown above do not include tax and",
+        "score": 0.7407374,
+        "raw_content": null,
+        "id": "0ecbec-04"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+        "title": "Issuance of a New Work Permit - Overseas",
+        "content": "6.   Except for federal fees, the service is free of charge via MOHRE's website and smart app.\n7.   Please note that the fees shown above do not include tax and collection charges. [...] 1.   Federal Fees - Work Permit Application - Category (1),(2),(3): 50\n2.   Issuance of work permit for two years - Category (1): 250\n3.   Issuance of work permit for two years - Category (2): 1200\n4.   Issuance of work permit for two years - Category (3): 3450\n5.   The commission for Business Centers is capped at 72 dirhams per service provided as part of the permit package (which includes printing job offer, employment contracts, and permit applications) [...] Image 7: tawasul\n   171\n    Call Center:600 590000\n\n©  MOHRE. All rights reserved. Last updated on \n\nFollow us on:\n   facebook\n   instagram\n   LinkedIn\n   X\n   YouTube\n\nCustomer pulse\n\nSearch",
+        "score": 0.7294234,
+        "raw_content": null,
+        "id": "30188b-05"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/transfer-work-permit-2022",
+        "title": "Issuance of a New Work Permit - Transfer Work Permit | Services...",
+        "content": "Except for federal fees, the service is free of charge via MOHRE's website and smart app. *Please note that the fees shown above do not include tax and",
+        "score": 0.7264256,
+        "raw_content": null,
+        "id": "ea3076-06"
+      },
+      {
+        "url": "https://mohre.gov.ae/en/media-center/news/10/7/2019/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%AA%D8%B7%D8%A8%D9%82-%D8%B1%D8%B3%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%AE%D9%81%D8%B6%D8%A9-%D9%84%D8%B9%D8%AF%D8%AF-145-%D8%AE%D8%AF%D9%85%D8%A9-%D9%88%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9",
+        "title": "MOHRE reduces fees of 145 services and transactions",
+        "content": "The current fee for issuing or renewing permits is AED150 for Category 1 establishments. For Category 2, the current fee is AED250 for Level A, AED500 for Level",
+        "score": 0.6165319,
+        "raw_content": null,
+        "id": "fa14b9-07"
+      },
+      {
+        "url": "https://www.mohre.gov.ae/en/services/training-and-work-permit-for-students-2022",
+        "title": "Training and Work Permit for Students",
+        "content": "Federal fees of 50 dirhams Except for federal charges, the service is free of charge via MOHRE's website and smart app *Please note that the fees shown above",
+        "score": 0.6020031,
+        "raw_content": null,
+        "id": "e3d35a-08"
+      },
+      {
+        "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+        "title": "Work permits | The Official Portal of the UAE Government",
+        "content": "The permit is granted free of charge for two years.\n\n \n\nIndividuals offering private tutoring without a permit from MOHRE will be subject to fines and penalties outlined in the applicable laws.\n\n \n\nFind Ministerial Resolution No. 710 of 2023 Regarding the Introduction of Private Tuition Work Permits (PDF, 217 KB).\n\n \n\nRead related news coverage.\n\n### Process for applying for, renewing and cancelling work permits\n\nConditions for issuing a work permit [...] Learn more about the updated fees for work permit renewals, amendments, and worker transfers between companies as per Cabinet Resolution No.(37) of 2022 Regarding The Amendment of Some Provisions of Cabinet Resolution No.(21) of 2022 Concerning Service Fees and Administrative Fines in the Ministry of Human Resources and Emiratisation.\n\nBelow is a list of the annexes attached in the resolution:\n\n### Suspension of new work permits for violating firms [...] Additionally, learn about the situations in which the employer is not considered late in issuing and renewing the work permit as mentioned in Article 3 of the Ministerial Decree No. 46 of 2022 Regarding Work Permits, Job Offers and Employment Contracts Forms.\n\n### Cost of work permits\n\nThe cost of issuing and renewing a work permit ranges from AED 250 to AED 3,450, and it depends on the company’s classification: A, B or C.",
+        "score": 0.5872331,
+        "raw_content": null,
+        "id": "d39560-09"
+      }
+    ],
+    "response_time": 0.0,
+    "request_id": "311cffd5-6ba7-4ab5-833e-f152ad38b93c"
+  }
+}
