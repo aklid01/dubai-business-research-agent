@@ -1,0 +1,10 @@
+title = "gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "cached public web pages used as offline fixtures"
+paths = [
+  '''canned_cache/''',
+]
