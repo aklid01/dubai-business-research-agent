@@ -11,6 +11,7 @@ from app.models import (
     RunEventRow,
     SourceRow,
 )
+from app.orchestrator.state_machine import assert_transition
 
 
 class Store:
@@ -56,6 +57,9 @@ class Store:
     def set_status(self, session_id: str, status: str):
         with SessionLocal() as db:
             row = db.get(ResearchSession, session_id)
+            if row.status == status:
+                return
+            assert_transition(row.status, status)
             row.status = status
             db.commit()
 

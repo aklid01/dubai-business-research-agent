@@ -1,7 +1,7 @@
 from app.contracts import SessionStatus
 
 TRANSITIONS = {
-    SessionStatus.created: {SessionStatus.planning},
+    SessionStatus.created: {SessionStatus.planning, SessionStatus.failed},
     SessionStatus.planning: {
         SessionStatus.researching,
         SessionStatus.paused,
@@ -17,6 +17,7 @@ TRANSITIONS = {
     },
     SessionStatus.analyzing: {
         SessionStatus.coverage_gate,
+        SessionStatus.researching,
         SessionStatus.paused,
         SessionStatus.stopped,
         SessionStatus.failed,
@@ -40,9 +41,10 @@ TRANSITIONS = {
         SessionStatus.planning,
         SessionStatus.coverage_gate,
         SessionStatus.writing,
+        SessionStatus.failed,
     },
     SessionStatus.stopped: set(),
-    SessionStatus.completed: set(),
+    SessionStatus.completed: {SessionStatus.researching, SessionStatus.failed},
     SessionStatus.failed: set(),
 }
 
