@@ -207,7 +207,10 @@ def summarize(rows: list[dict]) -> list[dict]:
         r = [
             x
             for x in rows
-            if x["mode"] == mode and not x["status"].startswith("skipped")
+            if x["mode"] == mode
+            and not x["status"].startswith("skipped")
+            and not x["status"].startswith("failed")
+            and x["status"] != "no matching FAQ entry"
         ]
         if not r:
             continue
@@ -277,8 +280,6 @@ async def main_async(args):
             else await (run_copilot(q) if args.mode == "copilot" else run_vanilla(q))
         )
         sc = score(q, r["text"], r["domains"], r["cited_only"])
-        if args.mode == "faq":
-            sc["citation_coverage"] = 1.0 if r.get("faq") else 0.0
         rows.append(
             {
                 "id": q["id"],

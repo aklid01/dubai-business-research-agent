@@ -2,8 +2,16 @@
   {
     "category": "Licences",
     "question": "What licence do I need to sell products online as a freelancer in Dubai?",
-    "keywords": ["freelancer", "sell", "online", "licence", "license", "e-trader", "products"],
-    "answer": "Online sellers based in Dubai generally need an e-trader licence from Dubai's economic department (DET). Some free zones also offer freelance or e-commerce permits. Check which option fits your activity with the issuing authority.",
+    "keywords": [
+      "freelancer",
+      "sell",
+      "online",
+      "licence",
+      "license",
+      "e-trader",
+      "products"
+    ],
+    "answer": "Online sellers based in Dubai generally need an e-trader licence from Dubai's economic department (DET). [1] Some free zones also offer freelance or e-commerce permits. [1] Check which option fits your activity with the issuing authority. [1]",
     "sources": [
       {
         "title": "Business | UAE Government Portal",
@@ -15,10 +23,20 @@
   {
     "category": "Free zones",
     "question": "How do I get a freelance permit in a Dubai free zone?",
-    "keywords": ["freelance", "permit", "free", "zone", "cost"],
-    "answer": "Several Dubai free zones offer freelance permits. Requirements, packages and prices differ by free zone, so compare the same activity and scope across zones and get a written quote.",
+    "keywords": [
+      "freelance",
+      "permit",
+      "free",
+      "zone",
+      "cost"
+    ],
+    "answer": "Several Dubai free zones offer freelance permits. [1] Requirements, packages and prices differ by free zone, so compare the same activity and scope across zones and get a written quote. [1]",
     "sources": [
-      { "title": "DMCC", "url": "https://www.dmcc.ae/", "domain": "dmcc.ae" },
+      {
+        "title": "DMCC",
+        "url": "https://www.dmcc.ae/",
+        "domain": "dmcc.ae"
+      },
       {
         "title": "Business | UAE Government Portal",
         "url": "https://u.ae/en/information-and-services/business",
@@ -29,8 +47,15 @@
   {
     "category": "Licences",
     "question": "Can a foreigner own 100 percent of a mainland company in Dubai?",
-    "keywords": ["foreigner", "foreign", "ownership", "100", "mainland", "company"],
-    "answer": "For most commercial activities, foreign investors can now own 100 percent of a mainland company. Some strategic activities remain restricted or need approvals, so confirm your activity with the licensing authority.",
+    "keywords": [
+      "foreigner",
+      "foreign",
+      "ownership",
+      "100",
+      "mainland",
+      "company"
+    ],
+    "answer": "For most commercial activities, foreign investors can now own 100 percent of a mainland company. [1] Some strategic activities remain restricted or need approvals, so confirm your activity with the licensing authority. [1]",
     "sources": [
       {
         "title": "Business | UAE Government Portal",
@@ -42,10 +67,21 @@
   {
     "category": "Free zones",
     "question": "Free zone or mainland licence for a two-person consultancy?",
-    "keywords": ["free", "zone", "mainland", "consultancy", "partners", "compare"],
-    "answer": "A free zone company is set up to operate inside its zone and internationally. A mainland licence lets you trade directly across the UAE. The right choice depends on where your clients are and on your activity, so check both with the authorities.",
+    "keywords": [
+      "free",
+      "zone",
+      "mainland",
+      "consultancy",
+      "partners",
+      "compare"
+    ],
+    "answer": "A free zone company is set up to operate inside its zone and internationally. [1] A mainland licence lets you trade directly across the UAE. [1] The right choice depends on where your clients are and on your activity, so check both with the authorities. [1]",
     "sources": [
-      { "title": "DMCC", "url": "https://www.dmcc.ae/", "domain": "dmcc.ae" },
+      {
+        "title": "DMCC",
+        "url": "https://www.dmcc.ae/",
+        "domain": "dmcc.ae"
+      },
       {
         "title": "Business | UAE Government Portal",
         "url": "https://u.ae/en/information-and-services/business",
@@ -56,8 +92,16 @@
   {
     "category": "Licences",
     "question": "What are the steps to get initial approval for a trade licence in Dubai?",
-    "keywords": ["steps", "initial", "approval", "trade", "licence", "license", "process"],
-    "answer": "The usual order is: choose your legal form and activity, reserve a trade name, get initial approval, arrange premises, obtain any external approvals, pay fees and receive the licence. Exact steps depend on the activity.",
+    "keywords": [
+      "steps",
+      "initial",
+      "approval",
+      "trade",
+      "licence",
+      "license",
+      "process"
+    ],
+    "answer": "The usual order is: choose your legal form and activity, reserve a trade name, get initial approval, arrange premises, obtain any external approvals, pay fees and receive the licence. [1] Exact steps depend on the activity. [1]",
     "sources": [
       {
         "title": "Business | UAE Government Portal",
@@ -80,9 +124,13 @@
       "staff",
       "rules"
     ],
-    "answer": "Mainland employers process employee work permits through the Ministry of Human Resources and Emiratisation (MOHRE). Free zone companies usually go through their free zone authority. A residence visa follows the work permit.",
+    "answer": "Mainland employers process employee work permits through the Ministry of Human Resources and Emiratisation (MOHRE). [1] Free zone companies usually go through their free zone authority. [1] A residence visa follows the work permit. [1]",
     "sources": [
-      { "title": "MOHRE", "url": "https://www.mohre.gov.ae/en/home.aspx", "domain": "mohre.gov.ae" }
+      {
+        "title": "MOHRE",
+        "url": "https://www.mohre.gov.ae/en/home.aspx",
+        "domain": "mohre.gov.ae"
+      }
     ]
   },
   {
@@ -98,7 +146,7 @@
       "emirates",
       "medical"
     ],
-    "answer": "Typical steps are: work permit, entry permit or status change, medical test, Emirates ID and visa stamping. Dubai residence visa services are handled by GDRFA. Free zone staff follow their zone's process.",
+    "answer": "Typical steps are: work permit, entry permit or status change, medical test, Emirates ID and visa stamping. [1] Dubai residence visa services are handled by GDRFA. [1] Free zone staff follow their zone's process. [1]",
     "sources": [
       {
         "title": "GDRFA services",
@@ -115,8 +163,15 @@
   {
     "category": "Tax",
     "question": "Does a new Dubai company need to register for corporate tax?",
-    "keywords": ["corporate", "tax", "register", "registration", "federal", "company"],
-    "answer": "UAE corporate tax is a federal tax. Taxable persons must register with the Federal Tax Authority. The headline rate is 9 percent on taxable income above the threshold. Check the FTA page for exemptions and thresholds.",
+    "keywords": [
+      "corporate",
+      "tax",
+      "register",
+      "registration",
+      "federal",
+      "company"
+    ],
+    "answer": "UAE corporate tax is a federal tax. [1] Taxable persons must register with the Federal Tax Authority. [1] The headline rate is 9 percent on taxable income above the threshold. [1] Check the FTA page for exemptions and thresholds. [1]",
     "sources": [
       {
         "title": "Federal Tax Authority: Corporate Tax",
@@ -128,8 +183,17 @@
   {
     "category": "Licences",
     "question": "How long does it take to get a trade licence in Dubai?",
-    "keywords": ["long", "time", "timeline", "take", "trade", "licence", "license", "days"],
-    "answer": "The official pages do not give one fixed timeline. It depends on the activity, the approvals required and how quickly documents are provided. Ask the issuing authority for an estimate.",
+    "keywords": [
+      "long",
+      "time",
+      "timeline",
+      "take",
+      "trade",
+      "licence",
+      "license",
+      "days"
+    ],
+    "answer": "The official pages do not give one fixed timeline. [1] It depends on the activity, the approvals required and how quickly documents are provided. [1] Ask the issuing authority for an estimate. [1]",
     "sources": [
       {
         "title": "Business | UAE Government Portal",
@@ -153,7 +217,13 @@
       "same",
       "activity"
     ],
-    "answer": "Fees vary by free zone and by package. Office type, visa allocation and the activity all change the total. Compare quotes with identical scope and ask each zone for a full fee schedule.",
-    "sources": [{ "title": "DMCC", "url": "https://www.dmcc.ae/", "domain": "dmcc.ae" }]
+    "answer": "Fees vary by free zone and by package. [1] Office type, visa allocation and the activity all change the total. [1] Compare quotes with identical scope and ask each zone for a full fee schedule. [1]",
+    "sources": [
+      {
+        "title": "DMCC",
+        "url": "https://www.dmcc.ae/",
+        "domain": "dmcc.ae"
+      }
+    ]
   }
 ]
