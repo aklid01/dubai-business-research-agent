@@ -46,8 +46,17 @@ def _normalize_evidence(evidence: list[Evidence] | list[dict]) -> list[dict]:
     return normalized
 
 
-def _dedupe_preserve_order(items: list[str]) -> list[str]:
-    return list(dict.fromkeys(items))
+def _resolve_source_ids(
+    raw_ids: list[str],
+    valid_source_ids: set[str],
+    evidence_id_map: dict[str, str],
+) -> list[str]:
+    resolved: list[str] = []
+    for sid in raw_ids:
+        target = sid if sid in valid_source_ids else evidence_id_map.get(sid)
+        if target and target not in resolved:
+            resolved.append(target)
+    return resolved
 
 
 def _compute_coverage(claims: list[Claim]) -> str:
@@ -78,17 +87,22 @@ async def analyze(
         return _fake_analyze(question_id, question_text, normalized)
 
     valid_source_ids = {str(e["source_id"]) for e in normalized if e.get("source_id")}
+    evidence_id_map = {
+        str(e["id"]): str(e["source_id"]) for e in normalized if e.get("id")
+    }
     ordered = sorted(
         normalized, key=lambda e: float(e.get("relevance") or 0), reverse=True
     )
     user = (
         f"Research question: {question_text}\n\n"
-        "Evidence entries (id | source_id | relevance | finding | quote):\n"
+        "Evidence entries (source_id | relevance | finding | quote):\n"
         + "\n".join(
-            f"- {e.get('id', '')} | {e.get('source_id', '')} | {float(e.get('relevance') or 0):.2f} | "
+            f"- {e.get('source_id', '')} | {float(e.get('relevance') or 0):.2f} | "
             f"{e.get('finding', '')} | quote: {e.get('quote', '')}"
             for e in ordered
         )
+        + "\n\nIn each claim's source_ids list, use ONLY source_id values exactly as shown "
+        "above (the second field of each entry). Never use any other identifier."
     )
     result = await llm.complete_json(SYSTEM_PROMPT, user, _ClaimTableOut, steering)
 
@@ -97,8 +111,8 @@ async def analyze(
         text = item.text.strip()
         if not text:
             continue
-        filtered_sources = _dedupe_preserve_order(
-            [sid for sid in item.source_ids if sid in valid_source_ids]
+        filtered_sources = _resolve_source_ids(
+            item.source_ids, valid_source_ids, evidence_id_map
         )
         if not filtered_sources:
             continue

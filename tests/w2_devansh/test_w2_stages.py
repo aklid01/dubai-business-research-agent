@@ -462,6 +462,48 @@ async def test_analyst_coverage_matches_claim_count_partial_and_missing(real_mod
 
 
 @pytest.mark.asyncio
+async def test_analyst_remaps_evidence_row_ids_to_source_ids(real_mode_env):
+    ev_models = _sample_evidence_models()
+
+    llm_payload = {
+        "claims": [
+            {
+                "text": "DET issues the e-Trader licence for online selling in Dubai.",
+                "source_ids": ["s2-e1"],
+                "conflict": False,
+                "conflict_note": None,
+            },
+            {
+                "text": "Annual licence cost varies between AED 1,070 (DET) and AED 7,500 (free zone).",
+                "source_ids": ["s1-e1", "s3", "hallucinated-s99"],
+                "conflict": True,
+                "conflict_note": "s1 reports AED 1,070 for DET e-Trader while s3 reports AED 7,500 for a free-zone permit.",
+            },
+            {
+                "text": "Unsupported claim citing only an unknown id.",
+                "source_ids": ["nonexistent-s404"],
+                "conflict": False,
+                "conflict_note": None,
+            },
+        ],
+        "coverage": "partial",
+    }
+
+    with patch(
+        "litellm.acompletion",
+        AsyncMock(return_value=_mock_response(json.dumps(llm_payload), 120)),
+    ):
+        table = await analyst.analyze(
+            "q1", "What licence is needed and what does it cost?", ev_models
+        )
+    assert isinstance(table, ClaimTable)
+    assert len(table.claims) == 2
+    assert table.claims[0].source_ids == ["s2"]
+    assert table.claims[1].source_ids == ["s1", "s3"]
+    assert table.coverage == "answered"
+
+
+@pytest.mark.asyncio
 async def test_analyst_fake_mode_accepts_models_and_dicts(fake_mode_env):
     ev_models = _sample_evidence_models()[:2]
     t_models = await analyst.analyze("q1", "Q?", ev_models)
