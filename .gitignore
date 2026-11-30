@@ -6,7 +6,7 @@ __pycache__/
 .ruff_cache/
 AGENTS.md
 
-docs/
+docs/report
 member-specs/
 CONTINGENCY-PRIVATE.md
 _pdfbuild/

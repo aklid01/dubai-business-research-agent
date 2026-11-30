@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "GQ-07",
+      "question": "What are the key differences between setting up a Dubai mainland LLC and a Dubai free zone company in terms of onshore trading rights, office requirements, and annual renewal costs?",
+      "expected_domains": ["det.ae", "dmcc.ae", "difc.ae", "u.ae"],
+      "expected_facts": [
+        "Mainland companies licensed by DET can trade directly across the UAE local market without a local distributor",
+        "Free zone companies generally require a local distributor, commercial agent, or onshore branch permit to trade directly in the UAE mainland",
+        "Both mainland and free zone licences require annual renewal and a registered office or flexi-desk, with fees varying significantly by authority"
+      ],
+      "notes": "conflict expected between mainland DET and free-zone (DMCC/DIFC) fee schedules and onshore trading rules"
+    },
+    {
+      "id": "GQ-08",
+      "question": "When must a new Dubai business register for Value Added Tax (VAT) and what is the standard UAE VAT rate?",
+      "expected_domains": ["tax.gov.ae", "u.ae"],
+      "expected_facts": [
+        "Mandatory VAT registration applies when taxable supplies and imports exceed AED 375,000 in the past 12 months or are expected to exceed it in the next 30 days",
+        "Voluntary VAT registration is available when taxable supplies or taxable expenses exceed AED 187,500",
+        "The standard UAE VAT rate is 5 percent, administered by the Federal Tax Authority"
+      ],
+      "notes": "tests federal FTA VAT registration thresholds distinct from corporate tax in GQ-06"
+    },
+    {
+      "id": "GQ-09",
+      "question": "What are the eligibility requirements and steps for a company founder to obtain an investor or partner residence visa in Dubai?",
+      "expected_domains": ["gdrfad.gov.ae", "u.ae", "det.ae", "dubai.ae"],
+      "expected_facts": [
+        "Company owners and partners holding a valid Dubai trade licence can apply for an investor or partner residence visa through GDRFA Dubai",
+        "The process requires an entry permit or status change, medical fitness test, Emirates ID registration, and residence visa issuance",
+        "Standard 2-year partner visas have lower capital requirements than 10-year Golden Visa investor pathways"
+      ],
+      "notes": "tests founder/investor residency pathway distinct from MOHRE employee work permits in GQ-05"
+    },
+    {
+      "id": "GQ-10",
+      "question": "How do the licensing requirements and setup costs for a fintech company in DIFC compare with a standard Dubai mainland commercial licence?",
+      "expected_domains": ["difc.ae", "det.ae", "u.ae"],
+      "expected_facts": [
+        "DIFC operates under an independent common-law legal and regulatory framework separate from Dubai mainland",
+        "Regulated financial services in DIFC require authorization from the Dubai Financial Services Authority (DFSA), whereas non-regulated tech firms may use a DIFC Innovation Licence",
+        "DIFC registration, office, and regulatory fees differ materially from standard DET mainland commercial licence costs"
+      ],
+      "notes": "conflict expected between DFSA-regulated licence costs, DIFC Innovation Licence packages, and DET mainland commercial licence fees"
+    }
+  ]
+}
