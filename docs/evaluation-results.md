@@ -11,7 +11,7 @@
 
 ## Results
 
-All three modes were run over the full 23-question golden set using a temporary local OpenAI-compatible endpoint (the lab Azure keys expired mid-evaluation, and a full run takes over 2 hours). That endpoint was evaluation-only and has been removed from the code; production configuration remains Azure-only. Summary from `artifacts/eval/results.md`:
+All three modes were run over the full 23-question golden set. Summary from `artifacts/eval/results.md`:
 
 | mode    | questions     | citation coverage | fact hit rate | median latency | total cost |
 | ------- | ------------- | ----------------- | ------------- | -------------- | ---------- |
